@@ -1,0 +1,42 @@
+{
+  "report_name": "cohort-analysis",
+  "generated_at": "2024-12-15T08:30:00Z",
+  "row_count": 12,
+  "columns": [
+    "cohort_month",
+    "new_customers",
+    "first_month_revenue",
+    "running_total_customers",
+    "retention_rate_pct"
+  ],
+  "data": [
+    {
+      "cohort_month": "2024-01",
+      "new_customers": 245,
+      "first_month_revenue": 48750.00,
+      "running_total_customers": 245,
+      "retention_rate_pct": 32.65
+    },
+    {
+      "cohort_month": "2024-02",
+      "new_customers": 198,
+      "first_month_revenue": 39200.50,
+      "running_total_customers": 443,
+      "retention_rate_pct": 28.79
+    },
+    {
+      "cohort_month": "2024-03",
+      "new_customers": 312,
+      "first_month_revenue": 62400.00,
+      "running_total_customers": 755,
+      "retention_rate_pct": 35.26
+    },
+    {
+      "cohort_month": "2024-04",
+      "new_customers": 276,
+      "first_month_revenue": 55200.75,
+      "running_total_customers": 1031,
+      "retention_rate_pct": 30.43
+    }
+  ]
+}

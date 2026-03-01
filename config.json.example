@@ -1,0 +1,14 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "ecommerce",
+    "user": "postgres",
+    "password": "input_password",
+    "sslmode": "disable"
+  },
+  "api": {
+    "base_url": "https://api.bi-platform.com",
+    "token": "input_bearer_token"
+  }
+}

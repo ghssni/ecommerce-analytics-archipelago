@@ -1,0 +1,79 @@
+{
+  "report_name": "rfm-analysis",
+  "generated_at": "2024-12-15T08:35:00Z",
+  "row_count": 5,
+  "columns": [
+    "name",
+    "email",
+    "recency_days",
+    "frequency",
+    "monetary",
+    "r_score",
+    "f_score",
+    "m_score",
+    "rfm_score",
+    "segment"
+  ],
+  "data": [
+    {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@example.com",
+      "recency_days": 3,
+      "frequency": 47,
+      "monetary": 28450.00,
+      "r_score": 5,
+      "f_score": 5,
+      "m_score": 5,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "name": "Marco Rossi",
+      "email": "marco.r@example.com",
+      "recency_days": 12,
+      "frequency": 23,
+      "monetary": 15200.50,
+      "r_score": 5,
+      "f_score": 5,
+      "m_score": 4,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "name": "Aisha Patel",
+      "email": "aisha.p@example.com",
+      "recency_days": 45,
+      "frequency": 12,
+      "monetary": 8900.00,
+      "r_score": 4,
+      "f_score": 4,
+      "m_score": 3,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "name": "Tom Wilson",
+      "email": "twilson@example.com",
+      "recency_days": 200,
+      "frequency": 4,
+      "monetary": 2100.00,
+      "r_score": 2,
+      "f_score": 2,
+      "m_score": 2,
+      "rfm_score": 6,
+      "segment": "At Risk"
+    },
+    {
+      "name": "Lisa Nguyen",
+      "email": "lisa.n@example.com",
+      "recency_days": 400,
+      "frequency": 1,
+      "monetary": 89.99,
+      "r_score": 1,
+      "f_score": 1,
+      "m_score": 1,
+      "rfm_score": 3,
+      "segment": "Lost"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+.PHONY: build run clean test help
+
+# Binary name matches the cmd/ subfolder
+BINARY_NAME=analytics
+BUILD_DIR=bin
+
+## build: Compile the binary
+build:
+	@echo "Building $(BINARY_NAME)..."
+	@mkdir -p $(BUILD_DIR)
+	go build -o $(BUILD_DIR)/$(BINARY_NAME) ./cmd/analytics/
+
+## run: Build and run with default args (override with ARGS=)
+## Example: make run ARGS="--report=rfm-analysis --output=reports/"
+run: build
+	./$(BUILD_DIR)/$(BINARY_NAME) $(ARGS)
+
+## dry-run: Show SQL for a report without executing
+## Example: make dry-run REPORT=cohort-analysis
+dry-run: build
+	./$(BUILD_DIR)/$(BINARY_NAME) --report=$(REPORT) --dry-run
+
+## list: Show all available reports
+list: build
+	./$(BUILD_DIR)/$(BINARY_NAME) --list
+
+## test: Run all tests
+test:
+	go test -v ./...
+
+## lint: Run go vet
+lint:
+	go vet ./...
+
+## clean: Remove build artifacts and generated reports
+clean:
+	rm -rf $(BUILD_DIR) reports/
+
+## tidy: Clean up go.mod and go.sum
+tidy:
+	go mod tidy
+
+## help: Show this help message
+help:
+	@echo "Usage: make [target]"
+	@echo ""
+	@sed -n 's/^## //p' $(MAKEFILE_LIST) | column -t -s ':'

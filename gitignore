@@ -1,0 +1,18 @@
+# Build output
+bin/
+analytics
+*.exe
+
+# Config with secrets
+config.json
+.env
+
+# Generated reports (keep sample outputs in docs/)
+reports/
+
+# Go
+vendor/
+
+# IDE
+.vscode/
+.idea/
